@@ -1,0 +1,63 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url("trio.jpg");
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+}
+
+table{
+    width: 70%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+thead{
+    background: #222;
+    color: white;
+}
+
+thead th{
+    padding: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 18px;
+}
+
+tbody td{
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+}
+
+tbody tr:nth-child(even){
+    background: #f3f3f3;
+}
+
+tbody tr:hover{
+    background: #ffe0e9;
+    transition: 0.3s;
+}
+
+.grade-a{
+    color: green;
+    font-weight: bold;
+}
+
+.grade-b{
+    color: orange;
+    font-weight: bold;
+}

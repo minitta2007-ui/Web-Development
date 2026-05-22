@@ -1,0 +1,24 @@
+ h1{
+            color:greenyellow;
+            font-size: medium;
+        }
+        h2{
+            color: deeppink;
+            font-size: x-large;
+        }
+        h3{
+            color: navy;
+            font-size: xx-large;
+        }
+        h4{
+            color:blueviolet;
+            font-size:larger;
+        }
+         h5{
+            color:darkturquoise;
+            font-size:larger;
+        }
+         h6{
+            color:lawngreen;
+            font-size:larger;
+        }

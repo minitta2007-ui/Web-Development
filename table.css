@@ -1,0 +1,26 @@
+#newone{
+    background-color:antiquewhite;
+}
+
+*{
+    color: deeppink;
+}
+body
+{
+    background-image: url("img.jpg");
+    padding: 40px;
+    margin-left: 700px;
+}
+th{
+    background-color: yellow;
+    color:rgb(29, 209, 209);
+    padding: 15px;
+}
+.one    {
+    background-color: blue;
+    color: blueviolet;
+}
+.two{
+    background-color: brown;
+    color: chartreuse;
+}
